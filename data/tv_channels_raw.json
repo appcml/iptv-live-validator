@@ -125638,5 +125638,21 @@
     "group": "General",
     "country": "XX",
     "source": "ar.m3u"
+  },
+  {
+    "name": "A Nove TV",
+    "url": "https://cloud.streamingconnect.tv/hls/anove/anove.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "BurrianaTeVe (1080p)",
+    "url": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
   }
 ]
