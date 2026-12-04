@@ -125670,5 +125670,13 @@
     "group": "General",
     "country": "XX",
     "source": "br.m3u"
+  },
+  {
+    "name": "AXN White (576i)",
+    "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
   }
 ]
