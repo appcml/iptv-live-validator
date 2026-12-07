@@ -125726,5 +125726,21 @@
     "group": "Documentary",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "Beteve (1080p)",
+    "url": "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Canal Taronja Anoia (1080p)",
+    "url": "https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
   }
 ]
