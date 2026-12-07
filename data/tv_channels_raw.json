@@ -125718,5 +125718,13 @@
     "group": "General",
     "country": "XX",
     "source": "es.m3u"
+  },
+  {
+    "name": "6'eren",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png",
+    "group": "Documentary",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
