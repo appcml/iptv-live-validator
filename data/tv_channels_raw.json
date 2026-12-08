@@ -125742,5 +125742,13 @@
     "group": "General",
     "country": "XX",
     "source": "es.m3u"
+  },
+  {
+    "name": "9XM (1080p)",
+    "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
+    "group": "Music",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
