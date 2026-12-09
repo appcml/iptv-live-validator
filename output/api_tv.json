@@ -1,22 +1,8 @@
 {
-  "updated_at": "2026-12-08 15:13:10",
+  "updated_at": "2026-12-09 01:39:41",
   "type": "tv",
-  "count": 346,
+  "count": 347,
   "channels": [
-    {
-      "name": "2GB Sydney (1080p)",
-      "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
-      "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "00s Replay",
-      "url": "https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
     {
       "name": "2M Monde +1 (1080p)",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
@@ -32,10 +18,10 @@
       "country": "XX"
     },
     {
-      "name": "2TV (720p)",
-      "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
-      "logo": "https://i.imgur.com/FJBL6zI.png",
-      "group": "General",
+      "name": "2GB Sydney (1080p)",
+      "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
+      "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -46,10 +32,10 @@
       "country": "XX"
     },
     {
-      "name": "3ABN Dare To Dream Network",
-      "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/oNUpXA9.png",
-      "group": "Religious",
+      "name": "2TV (720p)",
+      "url": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
+      "logo": "https://i.imgur.com/FJBL6zI.png",
+      "group": "General",
       "country": "XX"
     },
     {
@@ -67,17 +53,10 @@
       "country": "XX"
     },
     {
-      "name": "3ABN French",
-      "url": "https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/B5gsM7m.png",
+      "name": "3ABN Dare To Dream Network",
+      "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/oNUpXA9.png",
       "group": "Religious",
-      "country": "XX"
-    },
-    {
-      "name": "1Twente TV (1080p)",
-      "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
-      "logo": "https://i.imgur.com/ftiuNK3.png",
-      "group": "General",
       "country": "XX"
     },
     {
@@ -88,6 +67,13 @@
       "country": "XX"
     },
     {
+      "name": "1Twente TV (1080p)",
+      "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
+      "logo": "https://i.imgur.com/ftiuNK3.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
       "name": "3ABN International Network",
       "url": "https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8",
       "logo": "https://i.imgur.com/IecOZHR.png",
@@ -95,17 +81,17 @@
       "country": "XX"
     },
     {
-      "name": "3ABN Kids Network",
-      "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/z3npqO1.png",
-      "group": "Animation;Kids;Religious",
+      "name": "3ABN French",
+      "url": "https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/B5gsM7m.png",
+      "group": "Religious",
       "country": "XX"
     },
     {
-      "name": "3ABN Praise Him Music Network",
-      "url": "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/iBcqT8L.png",
-      "group": "Music;Religious",
+      "name": "00s Replay",
+      "url": "https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -116,10 +102,31 @@
       "country": "XX"
     },
     {
+      "name": "3ABN Praise Him Music Network",
+      "url": "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/iBcqT8L.png",
+      "group": "Music;Religious",
+      "country": "XX"
+    },
+    {
+      "name": "3ABN Kids Network",
+      "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/z3npqO1.png",
+      "group": "Animation;Kids;Religious",
+      "country": "XX"
+    },
+    {
       "name": "3ABN Proclaim! Network",
       "url": "https://3abn.bozztv.com/3abn2/Pro_live/smil:Pro_live.smil/playlist.m3u8",
       "logo": "https://i.imgur.com/zUMUNhe.png",
       "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "3AW Melbourne (1080p)",
+      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
+      "logo": "https://i.imgur.com/Z4MdB0S.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -130,10 +137,10 @@
       "country": "XX"
     },
     {
-      "name": "3AW Melbourne (1080p)",
-      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-      "logo": "https://i.imgur.com/Z4MdB0S.png",
-      "group": "News",
+      "name": "3Cat Plats bruts (1080p)",
+      "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
+      "logo": "https://i.imgur.com/49ZENis.png",
+      "group": "Classic;Comedy;Public;Series",
       "country": "XX"
     },
     {
@@ -151,48 +158,6 @@
       "country": "XX"
     },
     {
-      "name": "3point.dk",
-      "url": "https://jmp2.uk/plu-65b915780cb1a1000889b837.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "3Cat Plats bruts (1080p)",
-      "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
-      "logo": "https://i.imgur.com/49ZENis.png",
-      "group": "Classic;Comedy;Public;Series",
-      "country": "XX"
-    },
-    {
-      "name": "4K Travel TV (1080p)",
-      "url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "4 Kurd",
-      "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
-      "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
-      "group": "Music",
-      "country": "XX"
-    },
-    {
-      "name": "3 Stones TV (240p) [Not 24/7]",
-      "url": "https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8",
-      "logo": "https://i.imgur.com/im3g7T2.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "4UV (1080p)",
-      "url": "https://d3qg1liq0unuxm.cloudfront.net/4UV.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
       "name": "2x2 (576i)",
       "url": "https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=tenr-yHXUv1wibfka78s2A&e=2068731801&scheme=https",
       "logo": "https://i.imgur.com/fhQFLEl.png",
@@ -200,85 +165,8 @@
       "country": "XX"
     },
     {
-      "name": "5AAB TV (720p) [Not 24/7]",
-      "url": "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8",
-      "logo": "https://i.imgur.com/jrGrfof.png",
-      "group": "Entertainment",
-      "country": "XX"
-    },
-    {
-      "name": "4U TV (720p)",
-      "url": "https://hls.4utv.live/hls/stream.m3u8",
-      "logo": "https://i.imgur.com/PexhKwp.png",
-      "group": "Entertainment",
-      "country": "XX"
-    },
-    {
-      "name": "5-Minute Craft (1080p)",
-      "url": "https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "4TV News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "5TV Corrientes (480p) [Not 24/7]",
-      "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
-      "logo": "https://i.imgur.com/mSn7ACs.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "5 Exploring Britain",
-      "url": "https://jmp2.uk/plu-5ddf901280e3550009139c86.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "6PR Perth (1080p)",
-      "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
-      "logo": "https://i.imgur.com/Q9iCxg1.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "6 Wise Tv (720p)",
-      "url": "https://live.enhdtv.com:8081/8150/index.m3u8",
-      "logo": "https://jrlist70.pages.dev/list/wise.png",
-      "group": "Family",
-      "country": "XX"
-    },
-    {
-      "name": "5 Cops",
-      "url": "https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8",
-      "logo": "https://i.imgur.com/QFPRaXK.png",
-      "group": "Series",
-      "country": "XX"
-    },
-    {
-      "name": "5 Trucking Hell",
-      "url": "https://jmp2.uk/plu-656df2849d5ac400083be647.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "6 TV Telugu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "logo": "https://i.imgur.com/l3EcRnZ.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "5 Emergency Rescue",
-      "url": "https://jmp2.uk/plu-63c1384e829c850007922ca4.m3u8",
+      "name": "4K Travel TV (1080p)",
+      "url": "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -291,24 +179,115 @@
       "country": "XX"
     },
     {
-      "name": "7 TeleValencia (576p)",
-      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
-      "logo": "https://i.imgur.com/ILfXDRs.png",
+      "name": "3 Stones TV (240p) [Not 24/7]",
+      "url": "https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8",
+      "logo": "https://i.imgur.com/im3g7T2.png",
       "group": "General",
       "country": "XX"
     },
     {
-      "name": "7S Music (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
-      "logo": "https://i.imgur.com/zDiIhdN.png",
+      "name": "3point.dk",
+      "url": "https://jmp2.uk/plu-65b915780cb1a1000889b837.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "4 Kurd",
+      "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+      "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
       "group": "Music",
       "country": "XX"
     },
     {
-      "name": "7 RadioVisione (720p)",
-      "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
-      "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
-      "group": "Music",
+      "name": "4UV (1080p)",
+      "url": "https://d3qg1liq0unuxm.cloudfront.net/4UV.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "5AAB TV (720p) [Not 24/7]",
+      "url": "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8",
+      "logo": "https://i.imgur.com/jrGrfof.png",
+      "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "5-Minute Craft (1080p)",
+      "url": "https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "4U TV (720p)",
+      "url": "https://hls.4utv.live/hls/stream.m3u8",
+      "logo": "https://i.imgur.com/PexhKwp.png",
+      "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "4TV News (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "5 Cops",
+      "url": "https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8",
+      "logo": "https://i.imgur.com/QFPRaXK.png",
+      "group": "Series",
+      "country": "XX"
+    },
+    {
+      "name": "5TV Corrientes (480p) [Not 24/7]",
+      "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+      "logo": "https://i.imgur.com/mSn7ACs.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "6PR Perth (1080p)",
+      "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
+      "logo": "https://i.imgur.com/Q9iCxg1.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "5 Emergency Rescue",
+      "url": "https://jmp2.uk/plu-63c1384e829c850007922ca4.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "5 Trucking Hell",
+      "url": "https://jmp2.uk/plu-656df2849d5ac400083be647.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "5 Exploring Britain",
+      "url": "https://jmp2.uk/plu-5ddf901280e3550009139c86.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "6 Wise Tv (720p)",
+      "url": "https://live.enhdtv.com:8081/8150/index.m3u8",
+      "logo": "https://jrlist70.pages.dev/list/wise.png",
+      "group": "Family",
+      "country": "XX"
+    },
+    {
+      "name": "6 TV Telugu (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+      "logo": "https://i.imgur.com/l3EcRnZ.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -320,7 +299,35 @@
     },
     {
       "name": "7th Heaven",
+      "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "7S Music (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
+      "logo": "https://i.imgur.com/zDiIhdN.png",
+      "group": "Music",
+      "country": "XX"
+    },
+    {
+      "name": "7 TeleValencia (576p)",
+      "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+      "logo": "https://i.imgur.com/ILfXDRs.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "7th Heaven",
       "url": "https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "7th Heaven",
+      "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -340,17 +347,10 @@
       "country": "XX"
     },
     {
-      "name": "7th Heaven",
-      "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "7th Heaven",
-      "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "7 RadioVisione (720p)",
+      "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
+      "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
+      "group": "Music",
       "country": "XX"
     },
     {
@@ -368,17 +368,17 @@
       "country": "XX"
     },
     {
-      "name": "9X Jalwa (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png",
-      "group": "Music",
-      "country": "XX"
-    },
-    {
       "name": "8TV",
       "url": "http://cdn6.163189.xyz/163189/8tv",
       "logo": "https://i.imgur.com/Jkx9W88.png",
       "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "9X Jalwa (1080p)",
+      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png",
+      "group": "Music",
       "country": "XX"
     },
     {
@@ -403,13 +403,6 @@
       "country": "XX"
     },
     {
-      "name": "12TV Alicante (720p)",
-      "url": "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8",
-      "logo": "https://i.imgur.com/VSTgXsh.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
       "name": "9XM (1080p)",
       "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
@@ -417,10 +410,10 @@
       "country": "XX"
     },
     {
-      "name": "3ABN TV Uganda (720p) [Not 24/7]",
-      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
-      "logo": "https://i.imgur.com/mml9lI2.png",
-      "group": "Religious",
+      "name": "12TV Alicante (720p)",
+      "url": "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8",
+      "logo": "https://i.imgur.com/VSTgXsh.png",
+      "group": "General",
       "country": "XX"
     },
     {
@@ -431,17 +424,17 @@
       "country": "XX"
     },
     {
+      "name": "1KZN TV (576p)",
+      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg",
+      "group": "Entertainment;Family;General",
+      "country": "XX"
+    },
+    {
       "name": "13 Realities (1080p)",
       "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
       "logo": "https://i.imgur.com/m0SuwMU.png",
       "group": "Entertainment",
-      "country": "XX"
-    },
-    {
-      "name": "16 Anni e Incinta",
-      "url": "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8",
-      "logo": "",
-      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -452,13 +445,6 @@
       "country": "XX"
     },
     {
-      "name": "13 Siam Thai (1080p)",
-      "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
-      "logo": "https://i.imgur.com/FvEp1S2.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
       "name": "20 Minutes TV (1080p)",
       "url": "https://live-20minutestv.digiteka.com/1961167769/index.m3u8",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png",
@@ -466,30 +452,30 @@
       "country": "XX"
     },
     {
-      "name": "24 Hour Free Movies (720p)",
-      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8",
-      "logo": "https://i.imgur.com/iSVnzR1.png",
-      "group": "Movies",
+      "name": "3ABN TV Uganda (720p) [Not 24/7]",
+      "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
+      "logo": "https://i.imgur.com/mml9lI2.png",
+      "group": "Religious",
       "country": "XX"
     },
     {
-      "name": "12 канал (1080p)",
-      "url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
-      "logo": "https://i.imgur.com/OA9hm6e.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "24/7 Canal de Noticias",
-      "url": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
-      "logo": "https://i.imgur.com/4hDCB1M.png",
+      "name": "13 Siam Thai (1080p)",
+      "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
+      "logo": "https://i.imgur.com/FvEp1S2.png",
       "group": "News",
       "country": "XX"
     },
     {
-      "name": "24 News (576p)",
-      "url": "https://segment.yuppcdn.net/110322/channel24/playlist.m3u8",
-      "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
+      "name": "16 Anni e Incinta",
+      "url": "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "24/7 Canal de Noticias",
+      "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+      "logo": "https://i.imgur.com/4hDCB1M.png",
       "group": "News",
       "country": "XX"
     },
@@ -501,10 +487,10 @@
       "country": "XX"
     },
     {
-      "name": "24 TV (1080p)",
-      "url": "https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8",
-      "logo": "https://i.imgur.com/8FO41es.png",
-      "group": "News",
+      "name": "24 Hour Free Movies (720p)",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8",
+      "logo": "https://i.imgur.com/iSVnzR1.png",
+      "group": "Movies",
       "country": "XX"
     },
     {
@@ -515,6 +501,27 @@
       "country": "XX"
     },
     {
+      "name": "12 канал (1080p)",
+      "url": "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
+      "logo": "https://i.imgur.com/OA9hm6e.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "24 News (576p)",
+      "url": "https://segment.yuppcdn.net/110322/channel24/playlist.m3u8",
+      "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "24 TV (1080p)",
+      "url": "https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8",
+      "logo": "https://i.imgur.com/8FO41es.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
       "name": "28 kanala",
       "url": "https://streaming.28kanala.eus/hls/z.m3u8",
       "logo": "https://i.imgur.com/DyvK28q.png",
@@ -522,17 +529,10 @@
       "country": "XX"
     },
     {
-      "name": "24 Канал (1080p)",
-      "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "30A Georgia Hollywood Review TV (720p)",
-      "url": "https://30a-tv.com/gh.m3u8",
-      "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
-      "group": "Entertainment;News",
+      "name": "30A Golf Kingdom (720p)",
+      "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
+      "logo": "https://golfkingdom.net/wp-content/uploads/2022/04/golf-kingdom-st.jpg",
+      "group": "Sports",
       "country": "XX"
     },
     {
@@ -543,10 +543,24 @@
       "country": "XX"
     },
     {
-      "name": "30A Golf Kingdom (720p)",
-      "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
-      "logo": "https://golfkingdom.net/wp-content/uploads/2022/04/golf-kingdom-st.jpg",
-      "group": "Sports",
+      "name": "30A Investment Pitch (720p)",
+      "url": "https://30a-tv.com/feeds/xodglobal/30atv.m3u8",
+      "logo": "https://i.imgur.com/CKCtZo7.png",
+      "group": "Business",
+      "country": "XX"
+    },
+    {
+      "name": "30A Georgia Hollywood Review TV (720p)",
+      "url": "https://30a-tv.com/gh.m3u8",
+      "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
+      "group": "Entertainment;News",
+      "country": "XX"
+    },
+    {
+      "name": "24 Канал (1080p)",
+      "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -564,17 +578,10 @@
       "country": "XX"
     },
     {
-      "name": "30A Ridiculous TV (720p)",
-      "url": "https://30a-tv.com/feeds/720p/63.m3u8",
-      "logo": "https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",
-      "group": "Comedy",
-      "country": "XX"
-    },
-    {
-      "name": "30A Music (720p)",
-      "url": "https://30a-tv.com/music.m3u8",
-      "logo": "https://i.imgur.com/gNWg9tl.png",
-      "group": "Music",
+      "name": "30A Loomered TV",
+      "url": "https://30a-tv.com/loomer.m3u8",
+      "logo": "https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",
+      "group": "Documentary;News",
       "country": "XX"
     },
     {
@@ -585,17 +592,10 @@
       "country": "XX"
     },
     {
-      "name": "30A Investment Pitch (720p)",
-      "url": "https://30a-tv.com/feeds/xodglobal/30atv.m3u8",
-      "logo": "https://i.imgur.com/CKCtZo7.png",
-      "group": "Business",
-      "country": "XX"
-    },
-    {
-      "name": "30A Loomered TV",
-      "url": "https://30a-tv.com/loomer.m3u8",
-      "logo": "https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",
-      "group": "Documentary;News",
+      "name": "30A Ridiculous TV (720p)",
+      "url": "https://30a-tv.com/feeds/720p/63.m3u8",
+      "logo": "https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",
+      "group": "Comedy",
       "country": "XX"
     },
     {
@@ -606,24 +606,10 @@
       "country": "XX"
     },
     {
-      "name": "48 Hours",
-      "url": "https://jmp2.uk/plu-6346937a46f9a2000889073d.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "48 Hours",
-      "url": "https://jmp2.uk/plu-634690323ce5fa0007c621f2.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "1KZN TV (576p)",
-      "url": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
-      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg",
-      "group": "Entertainment;Family;General",
+      "name": "30A Music (720p)",
+      "url": "https://30a-tv.com/music.m3u8",
+      "logo": "https://i.imgur.com/gNWg9tl.png",
+      "group": "Music",
       "country": "XX"
     },
     {
@@ -634,13 +620,6 @@
       "country": "XX"
     },
     {
-      "name": "30A TV Classic Movies (720p)",
-      "url": "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8",
-      "logo": "https://babaktv.com/wp-content/uploads/2023/09/30A-Classi-Movies.jpeg",
-      "group": "Movies",
-      "country": "XX"
-    },
-    {
       "name": "30A The Beach Show (720p)",
       "url": "https://30a-tv.com/beachy.m3u8",
       "logo": "https://i.imgur.com/0j5Aget.png",
@@ -648,10 +627,31 @@
       "country": "XX"
     },
     {
+      "name": "30A TV Classic Movies (720p)",
+      "url": "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8",
+      "logo": "https://babaktv.com/wp-content/uploads/2023/09/30A-Classi-Movies.jpeg",
+      "group": "Movies",
+      "country": "XX"
+    },
+    {
+      "name": "48 Hours (1080p)",
+      "url": "https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8",
+      "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
+      "group": "Series",
+      "country": "XX"
+    },
+    {
       "name": "30A We Love Cars (720p)",
       "url": "https://30a-tv.com/feeds/vidaa/cars.m3u8",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxroqfE_hvEApKMQx03sSYXPeEh4ClaF5QSa8XfRwJW_So3vfSN0CjqzxN30H-qEBswqU&usqp=CAU",
       "group": "Auto",
+      "country": "XX"
+    },
+    {
+      "name": "48 Hours",
+      "url": "https://jmp2.uk/plu-6346937a46f9a2000889073d.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -669,10 +669,10 @@
       "country": "XX"
     },
     {
-      "name": "48 Hours (1080p)",
-      "url": "https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8",
-      "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
-      "group": "Series",
+      "name": "60 Days In by A&E (720p)",
+      "url": "https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -683,24 +683,10 @@
       "country": "XX"
     },
     {
-      "name": "50 Cent Action (720p)",
-      "url": "https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8",
-      "logo": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
-      "group": "Movies;Series",
-      "country": "XX"
-    },
-    {
-      "name": "60 Days In by A&E (720p)",
-      "url": "https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "name": "48 Hours",
+      "url": "https://jmp2.uk/plu-634690323ce5fa0007c621f2.m3u8",
       "logo": "",
       "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "88 Stereo (720p) [Not 24/7]",
-      "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
-      "logo": "https://i.imgur.com/i3YwORV.png",
-      "group": "Music",
       "country": "XX"
     },
     {
@@ -711,10 +697,17 @@
       "country": "XX"
     },
     {
-      "name": "90's Kids",
-      "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "50 Cent Action (720p)",
+      "url": "https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
+      "group": "Movies;Series",
+      "country": "XX"
+    },
+    {
+      "name": "70s Cinema",
+      "url": "https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8",
+      "logo": "https://i.imgur.com/mgXeEE4.png",
+      "group": "Movies",
       "country": "XX"
     },
     {
@@ -725,24 +718,24 @@
       "country": "XX"
     },
     {
-      "name": "90s Kids TV 2",
-      "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "70-80 TV (1080P)",
+      "url": "https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8",
+      "logo": "https://i.imgur.com/y4kNV3Q.png",
+      "group": "Music",
       "country": "XX"
     },
     {
-      "name": "90s Throwback",
-      "url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8",
-      "logo": "https://i.imgur.com/KoGko6M.png",
-      "group": "Movies",
+      "name": "88 Stereo (720p) [Not 24/7]",
+      "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+      "logo": "https://i.imgur.com/i3YwORV.png",
+      "group": "Music",
       "country": "XX"
     },
     {
-      "name": "60 Minutes",
-      "url": "https://jmp2.uk/plu-66b646f9cd0d3100086af83c.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "100% Auto Moto TV (406p) [Not 24/7]",
+      "url": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8",
+      "logo": "https://i.imgur.com/SZtJfOG.png",
+      "group": "Auto",
       "country": "XX"
     },
     {
@@ -753,10 +746,17 @@
       "country": "XX"
     },
     {
-      "name": "70-80 TV (1080P)",
-      "url": "https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8",
-      "logo": "https://i.imgur.com/y4kNV3Q.png",
-      "group": "Music",
+      "name": "60 Minutes",
+      "url": "https://jmp2.uk/plu-66b646f9cd0d3100086af83c.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "100% News (576p)",
+      "url": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8",
+      "logo": "https://i.imgur.com/bSXKdK5.png",
+      "group": "Business;News",
       "country": "XX"
     },
     {
@@ -767,10 +767,17 @@
       "country": "XX"
     },
     {
-      "name": "247 Box TV",
-      "url": "https://hls.247box.live/hls/stream.m3u8",
-      "logo": "https://i.imgur.com/t5AUthL.png",
-      "group": "Entertainment",
+      "name": "90's Kids",
+      "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "90s Kids TV 2",
+      "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -781,16 +788,37 @@
       "country": "XX"
     },
     {
-      "name": "360° Новости (1080p)",
-      "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/YXDeX8q.png",
-      "group": "News",
+      "name": "247 Box TV",
+      "url": "https://hls.247box.live/hls/stream.m3u8",
+      "logo": "https://i.imgur.com/t5AUthL.png",
+      "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "90s Throwback",
+      "url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8",
+      "logo": "https://i.imgur.com/KoGko6M.png",
+      "group": "Movies",
       "country": "XX"
     },
     {
       "name": "111 TV (720p)",
       "url": "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8",
       "logo": "https://i.imgur.com/kVREx1Q.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "360 TV (720p) [Not 24/7]",
+      "url": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8",
+      "logo": "https://i.imgur.com/agn47sQ.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "360° (1080p)",
+      "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
+      "logo": "https://i.imgur.com/VTJqdoX.png",
       "group": "General",
       "country": "XX"
     },
@@ -802,29 +830,22 @@
       "country": "XX"
     },
     {
-      "name": "360° (1080p)",
-      "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
-      "logo": "https://i.imgur.com/VTJqdoX.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "2900 Happiness",
-      "url": "https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8",
+      "name": "90210",
+      "url": "https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
     },
     {
-      "name": "360 TV (720p) [Not 24/7]",
-      "url": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8",
-      "logo": "https://i.imgur.com/agn47sQ.png",
-      "group": "News",
+      "name": "1001 Noites (720p) [Not 24/7]",
+      "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
+      "logo": "https://i.imgur.com/dWA9y2J.png",
+      "group": "Shop",
       "country": "XX"
     },
     {
-      "name": "90210",
-      "url": "https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8",
+      "name": "2900 Happiness",
+      "url": "https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -837,17 +858,17 @@
       "country": "XX"
     },
     {
+      "name": "360° Новости (1080p)",
+      "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/YXDeX8q.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
       "name": "¡OPA! (1080i) [Geo-blocked]",
       "url": "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8",
       "logo": "https://i.imgur.com/300c1ZH.png",
       "group": "Entertainment",
-      "country": "XX"
-    },
-    {
-      "name": "1001 Noites (720p) [Not 24/7]",
-      "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
-      "logo": "https://i.imgur.com/dWA9y2J.png",
-      "group": "Shop",
       "country": "XX"
     },
     {
@@ -862,13 +883,6 @@
       "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
       "logo": "https://i.imgur.com/Fykhzxh.jpg",
       "group": "Music",
-      "country": "XX"
-    },
-    {
-      "name": "70s Cinema",
-      "url": "https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8",
-      "logo": "https://i.imgur.com/mgXeEE4.png",
-      "group": "Movies",
       "country": "XX"
     },
     {
@@ -893,10 +907,10 @@
       "country": "XX"
     },
     {
-      "name": "A Caçadora de Relíquias",
-      "url": "https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "31 Kanal",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8",
+      "logo": "https://www.ikegami.co.jp/files/co/news/20250903_kazakhstanChannel31/Channel31_Logo.jpg",
+      "group": "General",
       "country": "XX"
     },
     {
@@ -907,8 +921,22 @@
       "country": "XX"
     },
     {
-      "name": "A Feiticeira",
-      "url": "https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8",
+      "name": "A7TV (1080p)",
+      "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
+      "logo": "https://i.imgur.com/RmFg8BN.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "A Haunting",
+      "url": "https://jmp2.uk/plu-64ff1d92d545e9000877fba4.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "A Caçadora de Relíquias",
+      "url": "https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -928,10 +956,10 @@
       "country": "XX"
     },
     {
-      "name": "A7TV (1080p)",
-      "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
-      "logo": "https://i.imgur.com/RmFg8BN.png",
-      "group": "General",
+      "name": "A Feiticeira",
+      "url": "https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -949,24 +977,10 @@
       "country": "XX"
     },
     {
-      "name": "A Haunting",
-      "url": "https://jmp2.uk/plu-64ff1d92d545e9000877fba4.m3u8",
+      "name": "A New Life in the Sun",
+      "url": "https://jmp2.uk/plu-6852854bce36f0644f37d765.m3u8",
       "logo": "",
       "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "AABC TV (480p)",
-      "url": "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8",
-      "logo": "https://i.imgur.com/Spu4s89.png",
-      "group": "Culture",
-      "country": "XX"
-    },
-    {
-      "name": "31 Kanal",
-      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8",
-      "logo": "https://www.ikegami.co.jp/files/co/news/20250903_kazakhstanChannel31/Channel31_Logo.jpg",
-      "group": "General",
       "country": "XX"
     },
     {
@@ -977,31 +991,17 @@
       "country": "XX"
     },
     {
+      "name": "AABC TV (480p)",
+      "url": "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8",
+      "logo": "https://i.imgur.com/Spu4s89.png",
+      "group": "Culture",
+      "country": "XX"
+    },
+    {
       "name": "Aaj Ki Khabar (1080p)",
       "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
       "logo": "",
       "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "A New Life in the Sun",
-      "url": "https://jmp2.uk/plu-6852854bce36f0644f37d765.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": ":24 (1080p)",
-      "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
-      "logo": "https://i.imgur.com/tTCuczU.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Aaj Tak HD (1080p)",
-      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png",
-      "group": "News",
       "country": "XX"
     },
     {
@@ -1012,24 +1012,10 @@
       "country": "XX"
     },
     {
-      "name": "Aastha (720p)",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8",
-      "logo": "https://i.imgur.com/IqgrV92.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
-      "name": ".sci-fi (576p)",
-      "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
-      "logo": "https://i.imgur.com/nSSUHcg.png",
-      "group": "Science",
-      "country": "XX"
-    },
-    {
-      "name": "Aastha Bhajan (480p)",
-      "url": "https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
+      "name": "Aamar Bangla (720p)",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Amaar_Bangla.png",
+      "group": "Entertainment",
       "country": "XX"
     },
     {
@@ -1040,16 +1026,30 @@
       "country": "XX"
     },
     {
-      "name": "Aamar Bangla (720p)",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Amaar_Bangla.png",
-      "group": "Entertainment",
+      "name": ":24 (1080p)",
+      "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+      "logo": "https://i.imgur.com/tTCuczU.png",
+      "group": "News",
       "country": "XX"
     },
     {
-      "name": "Aastha Gujarati (480p)",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/playlist.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png",
+      "name": ".sci-fi (576p)",
+      "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+      "logo": "https://i.imgur.com/nSSUHcg.png",
+      "group": "Science",
+      "country": "XX"
+    },
+    {
+      "name": "Aaj Tak HD (1080p)",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Aastha Bhajan (480p)",
+      "url": "https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540",
       "group": "Religious",
       "country": "XX"
     },
@@ -1068,6 +1068,20 @@
       "country": "XX"
     },
     {
+      "name": "Aastha (720p)",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8",
+      "logo": "https://i.imgur.com/IqgrV92.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Aastha Gujarati (480p)",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/playlist.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
       "name": "Aastha Tamil (480p)",
       "url": "https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8",
       "logo": "https://i.imgur.com/YQK9ewf.png",
@@ -1082,17 +1096,17 @@
       "country": "XX"
     },
     {
-      "name": "Aaseervatham TV (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8",
-      "logo": "https://i.imgur.com/GlfrYs7.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
       "name": "Aakaash Aath (576p)",
       "url": "https://cdn.pishow.tv/ott/live/969/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540",
       "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "Aaseervatham TV (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8",
+      "logo": "https://i.imgur.com/GlfrYs7.png",
+      "group": "Religious",
       "country": "XX"
     },
     {
@@ -1103,17 +1117,17 @@
       "country": "XX"
     },
     {
-      "name": "Abai TV (720p)",
-      "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8",
-      "logo": "https://i.imgur.com/Nw2R7Dq.png",
-      "group": "Culture",
-      "country": "XX"
-    },
-    {
       "name": "Abadan",
       "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8",
       "logo": "https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png",
       "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Abai TV (720p)",
+      "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8",
+      "logo": "https://i.imgur.com/Nw2R7Dq.png",
+      "group": "Culture",
       "country": "XX"
     },
     {
@@ -1201,13 +1215,6 @@
       "country": "XX"
     },
     {
-      "name": "ABC Entertains (720p)",
-      "url": "https://c.mjh.nz/abc-me.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
-      "group": "Education;Kids",
-      "country": "XX"
-    },
-    {
       "name": "ABC Kids",
       "url": "https://c.mjh.nz/abc-kids.m3u8",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
@@ -1215,15 +1222,29 @@
       "country": "XX"
     },
     {
-      "name": "ABC TV ACT (720p)",
-      "url": "https://c.mjh.nz/abc-act.m3u8",
-      "logo": "https://i.imgur.com/DPVQSjM.png",
-      "group": "General",
+      "name": "ABC Entertains (720p)",
+      "url": "https://c.mjh.nz/abc-me.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
+      "group": "Education;Kids",
       "country": "XX"
     },
     {
       "name": "ABC TV NSW (720p)",
       "url": "https://c.mjh.nz/abc-nsw.m3u8",
+      "logo": "https://i.imgur.com/DPVQSjM.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "ABC TV NT (720p)",
+      "url": "https://c.mjh.nz/abc-nt.m3u8",
+      "logo": "https://i.imgur.com/DPVQSjM.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "ABC TV ACT (720p)",
+      "url": "https://c.mjh.nz/abc-act.m3u8",
       "logo": "https://i.imgur.com/DPVQSjM.png",
       "group": "General",
       "country": "XX"
@@ -1243,10 +1264,10 @@
       "country": "XX"
     },
     {
-      "name": "ABC TV SA (720p)",
-      "url": "https://c.mjh.nz/abc-sa.m3u8",
-      "logo": "https://i.imgur.com/DPVQSjM.png",
-      "group": "General",
+      "name": "ABC-TV Paraguay",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+      "logo": "https://i.imgur.com/OqfBMGy.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -1257,8 +1278,8 @@
       "country": "XX"
     },
     {
-      "name": "ABC TV WA (720p)",
-      "url": "https://c.mjh.nz/abc-wa.m3u8",
+      "name": "ABC TV SA (720p)",
+      "url": "https://c.mjh.nz/abc-sa.m3u8",
       "logo": "https://i.imgur.com/DPVQSjM.png",
       "group": "General",
       "country": "XX"
@@ -1271,8 +1292,22 @@
       "country": "XX"
     },
     {
-      "name": "ABC TV NT (720p)",
-      "url": "https://c.mjh.nz/abc-nt.m3u8",
+      "name": "ABC WWAY 3",
+      "url": "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Aaj Entertainment (1080p)",
+      "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
+      "logo": "https://i.imgur.com/WK5Cqap.png",
+      "group": "Entertainment",
+      "country": "XX"
+    },
+    {
+      "name": "ABC TV WA (720p)",
+      "url": "https://c.mjh.nz/abc-wa.m3u8",
       "logo": "https://i.imgur.com/DPVQSjM.png",
       "group": "General",
       "country": "XX"
@@ -1285,17 +1320,17 @@
       "country": "XX"
     },
     {
-      "name": "ABC-TV Paraguay",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
-      "logo": "https://i.imgur.com/OqfBMGy.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
       "name": "ABN Africa (480p)",
       "url": "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8",
       "logo": "https://i.imgur.com/SLrX8Ef.png",
       "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Abdulmajeed Abdullah (1080p)",
+      "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+      "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+      "group": "Music",
       "country": "XX"
     },
     {
@@ -1310,20 +1345,6 @@
       "url": "https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8",
       "logo": "https://i.imgur.com/NCqZdaL.png",
       "group": "Movies;Religious",
-      "country": "XX"
-    },
-    {
-      "name": "ABC WWAY 3",
-      "url": "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Abdulmajeed Abdullah (1080p)",
-      "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
-      "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
-      "group": "Music",
       "country": "XX"
     },
     {
@@ -1355,16 +1376,16 @@
       "country": "XX"
     },
     {
-      "name": "ABNsat (720p)",
-      "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
-      "logo": "https://i.imgur.com/WhPlJzh.jpeg",
+      "name": "ABN Urdu (540p)",
+      "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
+      "logo": "https://i.imgur.com/Y9ScPIl.png",
       "group": "Religious",
       "country": "XX"
     },
     {
-      "name": "ABN Urdu (540p)",
-      "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
-      "logo": "https://i.imgur.com/Y9ScPIl.png",
+      "name": "ABNsat (720p)",
+      "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
+      "logo": "https://i.imgur.com/WhPlJzh.jpeg",
       "group": "Religious",
       "country": "XX"
     },
@@ -1383,10 +1404,10 @@
       "country": "XX"
     },
     {
-      "name": "Aaj Entertainment (1080p)",
-      "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
-      "logo": "https://i.imgur.com/WK5Cqap.png",
-      "group": "Entertainment",
+      "name": "ABP News (1080p)",
+      "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -1411,13 +1432,6 @@
       "country": "XX"
     },
     {
-      "name": "AC TV (480p) [Not 24/7]",
-      "url": "https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8",
-      "logo": "https://i.imgur.com/SYugK7Y.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
       "name": "ABP Asmita (1080p)",
       "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png",
@@ -1425,24 +1439,17 @@
       "country": "XX"
     },
     {
+      "name": "AC TV (480p) [Not 24/7]",
+      "url": "https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8",
+      "logo": "https://i.imgur.com/SYugK7Y.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
       "name": "ACCDN (1080p)",
       "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
       "logo": "https://i.imgur.com/V6Kaqha.png",
       "group": "Sports",
-      "country": "XX"
-    },
-    {
-      "name": "Acapulco Shore",
-      "url": "https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8",
-      "logo": "https://i.imgur.com/D2jgGOi.png",
-      "group": "Series",
-      "country": "XX"
-    },
-    {
-      "name": "ABP News (1080p)",
-      "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
-      "group": "News",
       "country": "XX"
     },
     {
@@ -1467,10 +1474,10 @@
       "country": "XX"
     },
     {
-      "name": "Acapulco Shore Pluto TV",
-      "url": "https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8",
-      "logo": "",
-      "group": "Undefined",
+      "name": "Access Media Productions Monterey Channel (720p)",
+      "url": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8",
+      "logo": "https://i.imgur.com/400m3ow.png",
+      "group": "General",
       "country": "XX"
     },
     {
@@ -1481,10 +1488,17 @@
       "country": "XX"
     },
     {
-      "name": "Access Media Productions Monterey Channel (720p)",
-      "url": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8",
-      "logo": "https://i.imgur.com/400m3ow.png",
-      "group": "General",
+      "name": "Acapulco Shore",
+      "url": "https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8",
+      "logo": "https://i.imgur.com/D2jgGOi.png",
+      "group": "Series",
+      "country": "XX"
+    },
+    {
+      "name": "Acapulco Shore Pluto TV",
+      "url": "https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1495,20 +1509,6 @@
       "country": "XX"
     },
     {
-      "name": "ACE TV (480p)",
-      "url": "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "Access Humboldt (1080p)",
-      "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8",
-      "logo": "https://i.imgur.com/tJl43uM.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
       "name": "AccessVision Channel 16 (720p)",
       "url": "https://livestream.telvue.com/accvision1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
       "logo": "https://i.imgur.com/vi4TCdb.png",
@@ -1516,10 +1516,10 @@
       "country": "XX"
     },
     {
-      "name": "AccessVision Channel 17 (720p)",
-      "url": "https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "logo": "https://i.imgur.com/vi4TCdb.png",
-      "group": "Legislative",
+      "name": "ACE TV (480p)",
+      "url": "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1530,10 +1530,10 @@
       "country": "XX"
     },
     {
-      "name": "Acento TV",
-      "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
-      "logo": "https://i.imgur.com/jhiZfHf.png",
-      "group": "News",
+      "name": "AccessVision Channel 17 (720p)",
+      "url": "https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "logo": "https://i.imgur.com/vi4TCdb.png",
+      "group": "Legislative",
       "country": "XX"
     },
     {
@@ -1551,9 +1551,23 @@
       "country": "XX"
     },
     {
+      "name": "Acento TV",
+      "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
+      "logo": "https://i.imgur.com/jhiZfHf.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
       "name": "Acheloos TV (576p)",
       "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
       "logo": "https://i.imgur.com/5SVMxcu.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Access Humboldt (1080p)",
+      "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8",
+      "logo": "https://i.imgur.com/tJl43uM.png",
       "group": "General",
       "country": "XX"
     },
@@ -1565,13 +1579,6 @@
       "country": "XX"
     },
     {
-      "name": "ACI Sport TV (1080p)",
-      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
-      "logo": "https://i.imgur.com/U8cHMOt.png",
-      "group": "Sports",
-      "country": "XX"
-    },
-    {
       "name": "Action Hollywood Movies (1080p)",
       "url": "https://amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8",
       "logo": "",
@@ -1579,10 +1586,10 @@
       "country": "XX"
     },
     {
-      "name": "Action 24 (1080p)",
-      "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
-      "group": "Movies",
+      "name": "ACI Sport TV (1080p)",
+      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
+      "logo": "https://i.imgur.com/U8cHMOt.png",
+      "group": "Sports",
       "country": "XX"
     },
     {
@@ -1593,17 +1600,17 @@
       "country": "XX"
     },
     {
+      "name": "Action 24 (1080p)",
+      "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
+      "group": "Movies",
+      "country": "XX"
+    },
+    {
       "name": "Actualidad 360 (1080p) [Geo-blocked]",
       "url": "https://amg01821-lovetv-amg01821c27-lg-es-6726.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-lovenews-lges/playlist.m3u8",
       "logo": "https://i.imgur.com/3YeTu0n.png",
       "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Acumuladores Obsessivos",
-      "url": "https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8",
-      "logo": "",
-      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1614,30 +1621,16 @@
       "country": "XX"
     },
     {
-      "name": "Activa TV (720p)",
-      "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
-      "logo": "https://i.imgur.com/VCUZKiw.png",
-      "group": "Music",
-      "country": "XX"
-    },
-    {
-      "name": "ACW UG TV (480p)",
-      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
-      "logo": "https://i.imgur.com/8pzEmcJ.jpeg",
-      "group": "General;Music",
+      "name": "Acumuladores Obsessivos",
+      "url": "https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
       "name": "Action Hollywood Movies (1080p)",
       "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8",
       "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "Adinkra TV (1080p)",
-      "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
-      "logo": "https://i.imgur.com/uwuSXJ8.png",
       "group": "Undefined",
       "country": "XX"
     },
@@ -1649,10 +1642,24 @@
       "country": "XX"
     },
     {
-      "name": "ADB TV (1080p)",
-      "url": "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8",
-      "logo": "https://i.ibb.co/HGfTJwt/ADBTV.jpg",
-      "group": "Religious",
+      "name": "ACW UG TV (480p)",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+      "logo": "https://i.imgur.com/8pzEmcJ.jpeg",
+      "group": "General;Music",
+      "country": "XX"
+    },
+    {
+      "name": "Activa TV (720p)",
+      "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
+      "logo": "https://i.imgur.com/VCUZKiw.png",
+      "group": "Music",
+      "country": "XX"
+    },
+    {
+      "name": "Adinkra TV (1080p)",
+      "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
+      "logo": "https://i.imgur.com/uwuSXJ8.png",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1670,8 +1677,8 @@
       "country": "XX"
     },
     {
-      "name": "Adjugé vendu !",
-      "url": "https://jmp2.uk/plu-64bab8ba5dc1660008969b5a.m3u8",
+      "name": "ADN Noticias (720p)",
+      "url": "https://jmp2.uk/plu-646ccd3681844c000974d6f4.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -1681,20 +1688,6 @@
       "url": "https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8",
       "logo": "https://i.imgur.com/uU01KHz.png",
       "group": "Religious",
-      "country": "XX"
-    },
-    {
-      "name": "ADN 40 (720p)",
-      "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
-      "logo": "https://i.imgur.com/Og17U9N.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "ADN Noticias (720p)",
-      "url": "https://jmp2.uk/plu-646ccd3681844c000974d6f4.m3u8",
-      "logo": "",
-      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1712,30 +1705,23 @@
       "country": "XX"
     },
     {
-      "name": "Afarin Baxcha (1080p)",
-      "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png",
-      "group": "Kids",
-      "country": "XX"
-    },
-    {
-      "name": "Adrenalina Pura TV",
-      "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
-      "logo": "https://i.imgur.com/Pvid2iH.png",
-      "group": "Movies",
-      "country": "XX"
-    },
-    {
-      "name": "Affare Fatto",
-      "url": "https://jmp2.uk/plu-64ec5c6644fe100009d114ae.m3u8",
+      "name": "Adjugé vendu !",
+      "url": "https://jmp2.uk/plu-64bab8ba5dc1660008969b5a.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
     },
     {
-      "name": "Afarin TV (720p) [Not 24/7]",
+      "name": "ADN 40 (720p)",
+      "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
+      "logo": "https://i.imgur.com/Og17U9N.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Afarin Baxcha (1080p)",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "logo": "https://i.imgur.com/6MnXD7g.png",
+      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png",
       "group": "Kids",
       "country": "XX"
     },
@@ -1747,9 +1733,30 @@
       "country": "XX"
     },
     {
+      "name": "Adrenalina Pura TV",
+      "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
+      "logo": "https://i.imgur.com/Pvid2iH.png",
+      "group": "Movies",
+      "country": "XX"
+    },
+    {
       "name": "Advocate Broadcasting Network (576p)",
       "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_045/Stream/playlist.m3u8",
       "logo": "https://i.imgur.com/ZkBEAp7.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Afarin TV (720p) [Not 24/7]",
+      "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
+      "logo": "https://i.imgur.com/6MnXD7g.png",
+      "group": "Kids",
+      "country": "XX"
+    },
+    {
+      "name": "Afghanistan International (720p)",
+      "url": "https://hls.afintl.com/hls/stream.m3u8",
+      "logo": "https://i.imgur.com/r8MmFRX.png",
       "group": "News",
       "country": "XX"
     },
@@ -1761,17 +1768,10 @@
       "country": "XX"
     },
     {
-      "name": "Afghanistan International (720p)",
-      "url": "https://hls.afintl.com/hls/stream.m3u8",
-      "logo": "https://i.imgur.com/r8MmFRX.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Aflam (1080p)",
-      "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
-      "logo": "https://i.imgur.com/cTLj7Yt.png",
-      "group": "Movies",
+      "name": "Affare Fatto",
+      "url": "https://jmp2.uk/plu-64ec5c6644fe100009d114ae.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -1779,6 +1779,20 @@
       "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8",
       "logo": "",
       "group": "Series",
+      "country": "XX"
+    },
+    {
+      "name": "Aflak",
+      "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+      "logo": "https://i.imgur.com/LkLCHpf.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Aflam (1080p)",
+      "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+      "logo": "https://i.imgur.com/cTLj7Yt.png",
+      "group": "Movies",
       "country": "XX"
     },
     {
@@ -1796,23 +1810,16 @@
       "country": "XX"
     },
     {
-      "name": "Aflak",
-      "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
-      "logo": "https://i.imgur.com/LkLCHpf.png",
-      "group": "General",
+      "name": "Africa 24 English (1080p)",
+      "url": "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8",
+      "logo": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",
+      "group": "News",
       "country": "XX"
     },
     {
       "name": "Africanews French (720p)",
       "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
       "logo": "https://i.imgur.com/5UxU4zc.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Africa 24 English (1080p)",
-      "url": "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8",
-      "logo": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",
       "group": "News",
       "country": "XX"
     },
@@ -1831,17 +1838,17 @@
       "country": "XX"
     },
     {
+      "name": "Africa 24 Sport (1080p)",
+      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
+      "logo": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",
+      "group": "News;Sports",
+      "country": "XX"
+    },
+    {
       "name": "Afrobeats (1080p)",
       "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
       "logo": "https://i.imgur.com/232ndRK.png",
       "group": "Music",
-      "country": "XX"
-    },
-    {
-      "name": "Afroculture TV",
-      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
-      "logo": "https://i.imgur.com/bjaZ3kO.png",
-      "group": "Culture",
       "country": "XX"
     },
     {
@@ -1852,10 +1859,10 @@
       "country": "XX"
     },
     {
-      "name": "Africa 24 Sport (1080p)",
-      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
-      "logo": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",
-      "group": "News;Sports",
+      "name": "Afroculture TV",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+      "logo": "https://i.imgur.com/bjaZ3kO.png",
+      "group": "Culture",
       "country": "XX"
     },
     {
@@ -1866,22 +1873,8 @@
       "country": "XX"
     },
     {
-      "name": "Aftab",
-      "url": "https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
       "name": "AFV with Alfonso Ribeiro (1080p)",
       "url": "https://d1o5yzickeowpa.cloudfront.net/playlist.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "Afterwork TV",
-      "url": "https://jmp2.uk/plu-68c01954f89c82a68b084a50.m3u8",
       "logo": "",
       "group": "Undefined",
       "country": "XX"
@@ -1894,6 +1887,20 @@
       "country": "XX"
     },
     {
+      "name": "Aftab",
+      "url": "https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "Afterwork TV",
+      "url": "https://jmp2.uk/plu-68c01954f89c82a68b084a50.m3u8",
+      "logo": "",
+      "group": "Undefined",
+      "country": "XX"
+    },
+    {
       "name": "Aghani Aghani TV (1080p)",
       "url": "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8",
       "logo": "https://i.imgur.com/o6HSfNg.png",
@@ -1901,10 +1908,10 @@
       "country": "XX"
     },
     {
-      "name": "Agrotendencia TV (1080p)",
-      "url": "https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8",
-      "logo": "https://i.imgur.com/frd60hR.png",
-      "group": "Outdoor",
+      "name": "Aguacate TV (1080p)",
+      "url": "https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8",
+      "logo": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",
+      "group": "Entertainment",
       "country": "XX"
     },
     {
@@ -1915,23 +1922,16 @@
       "country": "XX"
     },
     {
-      "name": "Aguacate TV (1080p)",
-      "url": "https://stream.aguacatetv.com:3949/hybrid/play.m3u8",
-      "logo": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",
-      "group": "Entertainment",
+      "name": "Agrotendencia TV (1080p)",
+      "url": "https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8",
+      "logo": "https://i.imgur.com/frd60hR.png",
+      "group": "Outdoor",
       "country": "XX"
     },
     {
       "name": "Aguila TV (1080p) [Not 24/7]",
       "url": "https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8",
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "AION TV (1080p) [Not 24/7]",
-      "url": "https://tv.airconnectradio.com/live.m3u8",
-      "logo": "https://i.imgur.com/DBvm7YS.png",
       "group": "General",
       "country": "XX"
     },
@@ -1943,17 +1943,10 @@
       "country": "XX"
     },
     {
-      "name": "Agro TV (360p) [Not 24/7]",
-      "url": "https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8",
-      "logo": "https://i.imgur.com/S7X1PiC.png",
-      "group": "Outdoor",
-      "country": "XX"
-    },
-    {
-      "name": "Akaal Channel (396p) [Geo-blocked]",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8",
-      "logo": "https://i.imgur.com/K81vNbk.png",
-      "group": "Religious",
+      "name": "AION TV (1080p) [Not 24/7]",
+      "url": "https://tv.airconnectradio.com/live.m3u8",
+      "logo": "https://i.imgur.com/DBvm7YS.png",
+      "group": "General",
       "country": "XX"
     },
     {
@@ -1961,6 +1954,20 @@
       "url": "https://jmp2.uk/plu-6812206e1b3e3be031a5c363.m3u8",
       "logo": "",
       "group": "Undefined",
+      "country": "XX"
+    },
+    {
+      "name": "Addis TV (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+      "logo": "https://i.imgur.com/kqHWrZ9.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Agro TV (360p) [Not 24/7]",
+      "url": "https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8",
+      "logo": "https://i.imgur.com/S7X1PiC.png",
+      "group": "Outdoor",
       "country": "XX"
     },
     {
@@ -1978,6 +1985,27 @@
       "country": "XX"
     },
     {
+      "name": "Aire de Santa Fe (1080p)",
+      "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
+      "logo": "https://i.imgur.com/60vSWW0.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Akaal Channel (396p) [Geo-blocked]",
+      "url": "https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8",
+      "logo": "https://i.imgur.com/K81vNbk.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "AKC TV (1080p)",
+      "url": "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8",
+      "logo": "https://i.imgur.com/XRTfoSp.png",
+      "group": "Outdoor",
+      "country": "XX"
+    },
+    {
       "name": "Akaku 55 (Hawaii) (1080p)",
       "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8",
       "logo": "https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel55-147x150-square.png",
@@ -1985,9 +2013,16 @@
       "country": "XX"
     },
     {
-      "name": "AKC TV (1080p)",
-      "url": "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8",
-      "logo": "https://i.imgur.com/XRTfoSp.png",
+      "name": "Adnkronos (720p)",
+      "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+      "logo": "https://i.imgur.com/mEoDAf1.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "AKC TV Meet The Breeds",
+      "url": "https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8",
+      "logo": "https://i.imgur.com/66avgdk.png",
       "group": "Outdoor",
       "country": "XX"
     },
@@ -1999,45 +2034,10 @@
       "country": "XX"
     },
     {
-      "name": "AKC TV Meet The Breeds",
-      "url": "https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8",
-      "logo": "https://i.imgur.com/66avgdk.png",
-      "group": "Outdoor",
-      "country": "XX"
-    },
-    {
-      "name": "Aire de Santa Fe (1080p)",
-      "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
-      "logo": "https://i.imgur.com/60vSWW0.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "Addis TV (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
-      "logo": "https://i.imgur.com/kqHWrZ9.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
       "name": "Al Alamiya 2",
       "url": "http://82.212.74.98:8000/live/7815.m3u8",
       "logo": "https://i.imgur.com/5FrE3Nv.png",
       "group": "Education",
-      "country": "XX"
-    },
-    {
-      "name": "Ajyal TV (720p)",
-      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
-      "logo": "https://i.imgur.com/i6Y7beR.jpg",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "Al Arabiya (1080p)",
-      "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
-      "logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png",
-      "group": "News",
       "country": "XX"
     },
     {
@@ -2048,16 +2048,16 @@
       "country": "XX"
     },
     {
-      "name": "Al Arabiya English (1080p)",
-      "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
-      "logo": "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png",
+      "name": "Al Arabiya (1080p)",
+      "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+      "logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png",
       "group": "News",
       "country": "XX"
     },
     {
-      "name": "Adnkronos (720p)",
-      "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
-      "logo": "https://i.imgur.com/mEoDAf1.png",
+      "name": "Al Arabiya English (1080p)",
+      "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
+      "logo": "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png",
       "group": "News",
       "country": "XX"
     },
@@ -2069,23 +2069,16 @@
       "country": "XX"
     },
     {
+      "name": "Ajyal TV (720p)",
+      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+      "logo": "https://i.imgur.com/i6Y7beR.jpg",
+      "group": "General",
+      "country": "XX"
+    },
+    {
       "name": "AKD Calcutta News (1080p)",
       "url": "https://live.legitpro.co.in/cnnnews/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Al Hadath (1080p)",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
-      "logo": "https://i.imgur.com/De4SEWE.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Al Araby TV (1080p)",
-      "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
-      "logo": "https://i.imgur.com/YMqWEe4.png",
       "group": "News",
       "country": "XX"
     },
@@ -2097,16 +2090,9 @@
       "country": "XX"
     },
     {
-      "name": "Al Horreya TV (1080p)",
-      "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
-      "logo": "https://i.imgur.com/EK75DMJ.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
-      "name": "Al Ekhbariya (1080p)",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
-      "logo": "https://i.imgur.com/WcRlHQm.png",
+      "name": "Al Hadath (1080p)",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+      "logo": "https://i.imgur.com/De4SEWE.png",
       "group": "News",
       "country": "XX"
     },
@@ -2118,6 +2104,13 @@
       "country": "XX"
     },
     {
+      "name": "Al Ekhbariya (1080p)",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+      "logo": "https://i.imgur.com/WcRlHQm.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
       "name": "Afghan Nobel TV (720p)",
       "url": "https://hls.afintl.com/hls/stream.m3u8",
       "logo": "https://i.ibb.co/0Mb1ZQC/IMG-20230628-133738.jpg",
@@ -2125,30 +2118,16 @@
       "country": "XX"
     },
     {
-      "name": "Al Ghad TV (1080p)",
-      "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
-      "logo": "https://i.imgur.com/ga6NXb9.png",
+      "name": "Al Araby TV (1080p)",
+      "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+      "logo": "https://i.imgur.com/YMqWEe4.png",
       "group": "News",
       "country": "XX"
     },
     {
-      "name": "Al Ittihad (552p) [Not 24/7]",
-      "url": "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8",
-      "logo": "https://i.imgur.com/QMUjPXx.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "Al Jadeed (1080p)",
-      "url": "http://185.9.2.18/chid_391/mono.m3u8",
-      "logo": "https://i.imgur.com/CfxR8o3.png",
-      "group": "General",
-      "country": "XX"
-    },
-    {
-      "name": "Al Hayat TV (720p)",
-      "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
-      "logo": "https://i.imgur.com/M8ZuzeB.png",
+      "name": "Al Horreya TV (1080p)",
+      "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
+      "logo": "https://i.imgur.com/EK75DMJ.png",
       "group": "Religious",
       "country": "XX"
     },
@@ -2160,6 +2139,20 @@
       "country": "XX"
     },
     {
+      "name": "Al Jadeed (1080p)",
+      "url": "http://185.9.2.18/chid_391/mono.m3u8",
+      "logo": "https://i.imgur.com/CfxR8o3.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
+      "name": "Al Ittihad (552p) [Not 24/7]",
+      "url": "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8",
+      "logo": "https://i.imgur.com/QMUjPXx.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
       "name": "Al Jazeera Documentary (1080p) [Geo-blocked]",
       "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
       "logo": "https://i.imgur.com/5dNJlLo.png",
@@ -2167,9 +2160,9 @@
       "country": "XX"
     },
     {
-      "name": "Al Jazeera Mubasher (1080p)",
-      "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
-      "logo": "https://i.imgur.com/X80DQvF.png",
+      "name": "Al Jazeera 2 (1080p)",
+      "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+      "logo": "https://i.imgur.com/miq8O1Q.png",
       "group": "News",
       "country": "XX"
     },
@@ -2181,9 +2174,16 @@
       "country": "XX"
     },
     {
-      "name": "Al Jazeera 2 (1080p)",
-      "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
-      "logo": "https://i.imgur.com/miq8O1Q.png",
+      "name": "Al Hayat TV (720p)",
+      "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+      "logo": "https://i.imgur.com/M8ZuzeB.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Al Ghad TV (1080p)",
+      "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+      "logo": "https://i.imgur.com/ga6NXb9.png",
       "group": "News",
       "country": "XX"
     },
@@ -2195,10 +2195,10 @@
       "country": "XX"
     },
     {
-      "name": "Ajman TV (1080p)",
-      "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-      "logo": "https://i.imgur.com/hVNIwgE.png",
-      "group": "General",
+      "name": "Al Jazeera Mubasher (1080p)",
+      "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+      "logo": "https://i.imgur.com/X80DQvF.png",
+      "group": "News",
       "country": "XX"
     },
     {
@@ -2209,16 +2209,16 @@
       "country": "XX"
     },
     {
-      "name": "Al Masirah (720p) [Not 24/7]",
-      "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
-      "logo": "https://i.imgur.com/V055t5e.png",
+      "name": "Al Jazeera Mubasher Broadcast 2 (1080p)",
+      "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
+      "logo": "https://i.imgur.com/nJmi6G6.png",
       "group": "News",
       "country": "XX"
     },
     {
-      "name": "Al Manar (576p) [Not 24/7]",
-      "url": "https://edge.fastpublish.me/live/index.m3u8",
-      "logo": "https://i.imgur.com/sOQLV7L.png",
+      "name": "Al Masirah (720p) [Not 24/7]",
+      "url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
+      "logo": "https://i.imgur.com/V055t5e.png",
       "group": "News",
       "country": "XX"
     },
@@ -2226,6 +2226,20 @@
       "name": "Al Masar TV (576p)",
       "url": "https://starmenajo.com/hls/almasar/index.m3u8",
       "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Al Mayadeen (576p)",
+      "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+      "logo": "https://i.imgur.com/GtQOKeW.png",
+      "group": "News",
+      "country": "XX"
+    },
+    {
+      "name": "Al Manar (576p) [Not 24/7]",
+      "url": "https://edge.fastpublish.me/live/index.m3u8",
+      "logo": "https://i.imgur.com/sOQLV7L.png",
       "group": "News",
       "country": "XX"
     },
@@ -2244,30 +2258,9 @@
       "country": "XX"
     },
     {
-      "name": "Al Jazeera Mubasher Broadcast 2 (1080p)",
-      "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
-      "logo": "https://i.imgur.com/nJmi6G6.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
-      "name": "Al Mayadeen (576p)",
-      "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/GtQOKeW.png",
-      "group": "News",
-      "country": "XX"
-    },
-    {
       "name": "Al Quran Al Kareem TV (720p)",
       "url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8",
       "logo": "https://i.imgur.com/A2fJysM.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
-      "name": "Al Resalah (1080p) [Geo-blocked]",
-      "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
-      "logo": "https://i.imgur.com/7o4HgrP.png",
       "group": "Religious",
       "country": "XX"
     },
@@ -2286,13 +2279,6 @@
       "country": "XX"
     },
     {
-      "name": "Al Riyadh Radio (1080p)",
-      "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
-      "logo": "https://i.imgur.com/8PH1Lak.png",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
       "name": "Al Qamar TV (1080p)",
       "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
       "logo": "https://i.imgur.com/zkBT0C8.png",
@@ -2300,10 +2286,17 @@
       "country": "XX"
     },
     {
-      "name": "Al Rasheed TV (1080p) [Not 24/7]",
-      "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
-      "logo": "https://i.imgur.com/ltyRjPK.png",
-      "group": "General",
+      "name": "Al Resalah (1080p) [Geo-blocked]",
+      "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+      "logo": "https://i.imgur.com/7o4HgrP.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Al Riyadh Radio (1080p)",
+      "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+      "logo": "https://i.imgur.com/8PH1Lak.png",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -2314,9 +2307,9 @@
       "country": "XX"
     },
     {
-      "name": "Al Shallal TV (1080p)",
-      "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
-      "logo": "https://i.imgur.com/otAHLRo.png",
+      "name": "Al Rasheed TV (1080p) [Not 24/7]",
+      "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
+      "logo": "https://i.imgur.com/ltyRjPK.png",
       "group": "General",
       "country": "XX"
     },
@@ -2335,6 +2328,13 @@
       "country": "XX"
     },
     {
+      "name": "Al Shallal TV (1080p)",
+      "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+      "logo": "https://i.imgur.com/otAHLRo.png",
+      "group": "General",
+      "country": "XX"
+    },
+    {
       "name": "Al Saudiya (1080p)",
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
       "logo": "https://i.imgur.com/GRQTndk.png",
@@ -2346,6 +2346,13 @@
       "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
       "logo": "https://i.imgur.com/S6LcTJv.png",
       "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Al salir de clase",
+      "url": "https://jmp2.uk/plu-65b91e530d9ab40008340d8d.m3u8",
+      "logo": "",
+      "group": "Undefined",
       "country": "XX"
     },
     {
@@ -2370,13 +2377,6 @@
       "country": "XX"
     },
     {
-      "name": "Al-Aimma TV (1080p)",
-      "url": "https://alaimma.tv/live/index.m3u8",
-      "logo": "https://alaimma.tv/alaimma-logo.png",
-      "group": "Religious",
-      "country": "XX"
-    },
-    {
       "name": "Al Yaum TV (1080p)",
       "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
       "logo": "https://i.imgur.com/rBixF3P.png",
@@ -2391,16 +2391,9 @@
       "country": "XX"
     },
     {
-      "name": "Al salir de clase",
-      "url": "https://jmp2.uk/plu-65b91e530d9ab40008340d8d.m3u8",
-      "logo": "",
-      "group": "Undefined",
-      "country": "XX"
-    },
-    {
-      "name": "Al-MahdiTV (1080p)",
-      "url": "https://iptv.almahditv.com/almahditv/playlist.m3u8",
-      "logo": "https://i.imgur.com/S1YM83i.png",
+      "name": "Al-Aimma TV (1080p)",
+      "url": "https://alaimma.tv/live/index.m3u8",
+      "logo": "https://alaimma.tv/alaimma-logo.png",
       "group": "Religious",
       "country": "XX"
     },
@@ -2412,9 +2405,9 @@
       "country": "XX"
     },
     {
-      "name": "Al-Jawadain TV (1080p) [Not 24/7]",
-      "url": "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8",
-      "logo": "https://i.imgur.com/Eo3UYCK.png",
+      "name": "Al-MahdiTV (1080p)",
+      "url": "https://iptv.almahditv.com/almahditv/playlist.m3u8",
+      "logo": "https://i.imgur.com/S1YM83i.png",
       "group": "Religious",
       "country": "XX"
     },
@@ -2423,6 +2416,20 @@
       "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
       "logo": "https://i.imgur.com/UVndAta.png",
       "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Al-Jawadain TV (1080p) [Not 24/7]",
+      "url": "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8",
+      "logo": "https://i.imgur.com/Eo3UYCK.png",
+      "group": "Religious",
+      "country": "XX"
+    },
+    {
+      "name": "Ajman TV (1080p)",
+      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+      "logo": "https://i.imgur.com/hVNIwgE.png",
+      "group": "General",
       "country": "XX"
     }
   ]
