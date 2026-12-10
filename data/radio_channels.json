@@ -10,8 +10,8 @@
       "url": "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.03,
-      "checked_at": "2026-12-09 14:08:11",
+      "response_time": 0.04,
+      "checked_at": "2026-12-10 05:28:00",
       "error": ""
     }
   },
@@ -26,8 +26,8 @@
       "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.32,
-      "checked_at": "2026-12-09 14:08:12",
+      "response_time": 0.77,
+      "checked_at": "2026-12-10 05:28:03",
       "error": ""
     }
   },
@@ -42,8 +42,8 @@
       "url": "https://livelegitpro.in/hls2/newstime/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.8,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.9,
+      "checked_at": "2026-12-10 05:28:05",
       "error": ""
     }
   },
@@ -58,88 +58,8 @@
       "url": "https://amixtv.com:8081/talangavision/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.16,
-      "checked_at": "2026-12-09 14:08:14",
-      "error": ""
-    }
-  },
-  {
-    "name": "NPR News",
-    "url": "https://npr-ice.streamguys1.com/live.mp3",
-    "logo": "",
-    "group": "Noticias",
-    "country": "US",
-    "source": "static",
-    "validation": {
-      "url": "https://npr-ice.streamguys1.com/live.mp3",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.37,
-      "checked_at": "2026-12-09 14:08:10",
-      "error": ""
-    }
-  },
-  {
-    "name": "Cadena 3 AR",
-    "url": "https://cadena3.com/stream/cadena3.aac",
-    "logo": "",
-    "group": "Radio AR",
-    "country": "CL",
-    "source": "cic-tv",
-    "validation": {
-      "url": "https://cadena3.com/stream/cadena3.aac",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.26,
-      "checked_at": "2026-12-09 14:08:11",
-      "error": ""
-    }
-  },
-  {
-    "name": "Pudahuel FM CL",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3",
-    "logo": "",
-    "group": "Radio CL",
-    "country": "CL",
-    "source": "cic-tv",
-    "validation": {
-      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3",
-      "online": true,
-      "status_code": 200,
-      "response_time": 1.33,
-      "checked_at": "2026-12-09 14:08:10",
-      "error": ""
-    }
-  },
-  {
-    "name": "3ABN Dare To Dream Network",
-    "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/oNUpXA9.png",
-    "group": "Religious",
-    "country": "XX",
-    "source": "index.m3u",
-    "validation": {
-      "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.2,
-      "checked_at": "2026-12-09 14:08:12",
-      "error": ""
-    }
-  },
-  {
-    "name": "Caracol Radio CO",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO.mp3",
-    "logo": "",
-    "group": "Radio CO",
-    "country": "CL",
-    "source": "cic-tv",
-    "validation": {
-      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO.mp3",
-      "online": true,
-      "status_code": 200,
-      "response_time": 1.25,
-      "checked_at": "2026-12-09 14:08:11",
+      "response_time": 0.11,
+      "checked_at": "2026-12-10 05:28:07",
       "error": ""
     }
   },
@@ -154,40 +74,72 @@
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ADN.mp3",
       "online": true,
       "status_code": 200,
-      "response_time": 1.86,
-      "checked_at": "2026-12-09 14:08:10",
+      "response_time": 0.74,
+      "checked_at": "2026-12-10 05:28:00",
       "error": ""
     }
   },
   {
-    "name": "Dance FM (720p)",
-    "url": "https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8",
+    "name": "Cadena 3 AR",
+    "url": "https://cadena3.com/stream/cadena3.aac",
     "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "cl.m3u",
+    "group": "Radio AR",
+    "country": "CL",
+    "source": "cic-tv",
     "validation": {
-      "url": "https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8",
+      "url": "https://cadena3.com/stream/cadena3.aac",
       "online": true,
       "status_code": 200,
-      "response_time": 0.4,
-      "checked_at": "2026-12-09 14:08:12",
+      "response_time": 0.31,
+      "checked_at": "2026-12-10 05:28:00",
       "error": ""
     }
   },
   {
-    "name": "7 RadioVisione (720p)",
-    "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
-    "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
-    "group": "Music",
+    "name": "Caracol Radio CO",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO.mp3",
+    "logo": "",
+    "group": "Radio CO",
+    "country": "CL",
+    "source": "cic-tv",
+    "validation": {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO.mp3",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.51,
+      "checked_at": "2026-12-10 05:28:00",
+      "error": ""
+    }
+  },
+  {
+    "name": "Pudahuel FM CL",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3",
+    "logo": "",
+    "group": "Radio CL",
+    "country": "CL",
+    "source": "cic-tv",
+    "validation": {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.67,
+      "checked_at": "2026-12-10 05:28:00",
+      "error": ""
+    }
+  },
+  {
+    "name": "3ABN Dare To Dream Network",
+    "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/oNUpXA9.png",
+    "group": "Religious",
     "country": "XX",
     "source": "index.m3u",
     "validation": {
-      "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
+      "url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.57,
-      "checked_at": "2026-12-09 14:08:12",
+      "response_time": 0.28,
+      "checked_at": "2026-12-10 05:28:01",
       "error": ""
     }
   },
@@ -202,40 +154,40 @@
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3",
       "online": true,
       "status_code": 200,
-      "response_time": 1.23,
-      "checked_at": "2026-12-09 14:08:11",
+      "response_time": 0.8,
+      "checked_at": "2026-12-10 05:28:01",
       "error": ""
     }
   },
   {
-    "name": "13 Siam Thai (1080p)",
-    "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
-    "logo": "https://i.imgur.com/FvEp1S2.png",
-    "group": "News",
-    "country": "XX",
-    "source": "index.m3u",
-    "validation": {
-      "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.78,
-      "checked_at": "2026-12-09 14:08:12",
-      "error": ""
-    }
-  },
-  {
-    "name": "Radio Suyai TV (1080p)",
-    "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
+    "name": "Dance FM (720p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
     "source": "cl.m3u",
     "validation": {
-      "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
+      "url": "https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.46,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.47,
+      "checked_at": "2026-12-10 05:28:01",
+      "error": ""
+    }
+  },
+  {
+    "name": "7 RadioVisione (720p)",
+    "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
+    "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
+    "group": "Music",
+    "country": "XX",
+    "source": "index.m3u",
+    "validation": {
+      "url": "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.78,
+      "checked_at": "2026-12-10 05:28:01",
       "error": ""
     }
   },
@@ -250,56 +202,40 @@
       "url": "https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.25,
-      "checked_at": "2026-12-09 14:08:12",
+      "response_time": 0.19,
+      "checked_at": "2026-12-10 05:28:02",
       "error": ""
     }
   },
   {
-    "name": "Azahares Radio Multimedia (720p)",
-    "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+    "name": "Radio Suyai TV (1080p)",
+    "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
-    "source": "ar.m3u",
+    "source": "cl.m3u",
     "validation": {
-      "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+      "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.14,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.42,
+      "checked_at": "2026-12-10 05:28:12",
       "error": ""
     }
   },
   {
-    "name": "Beats Radio (480p)",
-    "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
-    "logo": "",
-    "group": "General",
+    "name": "13 Siam Thai (1080p)",
+    "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
+    "logo": "https://i.imgur.com/FvEp1S2.png",
+    "group": "News",
     "country": "XX",
-    "source": "ar.m3u",
+    "source": "index.m3u",
     "validation": {
-      "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
+      "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.18,
-      "checked_at": "2026-12-09 14:08:13",
-      "error": ""
-    }
-  },
-  {
-    "name": "Power Max Radio TV (720p)",
-    "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "ar.m3u",
-    "validation": {
-      "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.14,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.94,
+      "checked_at": "2026-12-10 05:28:01",
       "error": ""
     }
   },
@@ -314,104 +250,40 @@
       "url": "https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.94,
-      "checked_at": "2026-12-09 14:08:12",
-      "error": ""
-    }
-  },
-  {
-    "name": "Radio Conexion Web TV (720p)",
-    "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "ar.m3u",
-    "validation": {
-      "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.65,
-      "checked_at": "2026-12-09 14:08:13",
-      "error": ""
-    }
-  },
-  {
-    "name": "Radio Yguazú TV (480p)",
-    "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "ar.m3u",
-    "validation": {
-      "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.28,
-      "checked_at": "2026-12-09 14:08:14",
-      "error": ""
-    }
-  },
-  {
-    "name": "Radiocanal San Francisco (1080p)",
-    "url": "http://204.199.3.2/.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "ar.m3u",
-    "validation": {
-      "url": "http://204.199.3.2/.m3u8",
-      "online": true,
-      "status_code": 200,
       "response_time": 0.31,
-      "checked_at": "2026-12-09 14:08:14",
+      "checked_at": "2026-12-10 05:28:02",
       "error": ""
     }
   },
   {
-    "name": "Radio TV Neuquén (720p) [Not 24/7]",
-    "url": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+    "name": "Beats Radio (480p)",
+    "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
     "source": "ar.m3u",
     "validation": {
-      "url": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+      "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 1.25,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.29,
+      "checked_at": "2026-12-10 05:28:02",
       "error": ""
     }
   },
   {
-    "name": "Catve FM (720p) [Not 24/7]",
-    "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "br.m3u",
-    "validation": {
-      "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.75,
-      "checked_at": "2026-12-09 14:08:14",
-      "error": ""
-    }
-  },
-  {
-    "name": "Más FM 95.9 (720p)",
-    "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+    "name": "Power Max Radio TV (720p)",
+    "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
     "source": "ar.m3u",
     "validation": {
-      "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+      "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 2.19,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.2,
+      "checked_at": "2026-12-10 05:28:02",
       "error": ""
     }
   },
@@ -426,8 +298,72 @@
       "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 2.14,
-      "checked_at": "2026-12-09 14:08:13",
+      "response_time": 0.27,
+      "checked_at": "2026-12-10 05:28:02",
+      "error": ""
+    }
+  },
+  {
+    "name": "Más FM 95.9 (720p)",
+    "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.69,
+      "checked_at": "2026-12-10 05:28:02",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radio Conexion Web TV (720p)",
+    "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.72,
+      "checked_at": "2026-12-10 05:28:02",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radio Yguazú TV (480p)",
+    "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.25,
+      "checked_at": "2026-12-10 05:28:03",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radiocanal San Francisco (1080p)",
+    "url": "http://204.199.3.2/.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "http://204.199.3.2/.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.36,
+      "checked_at": "2026-12-10 05:28:03",
       "error": ""
     }
   },
@@ -442,8 +378,8 @@
       "url": "https://movil.ejeserver.com/live/lamoradatv.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.2,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.23,
+      "checked_at": "2026-12-10 05:28:03",
       "error": ""
     }
   },
@@ -458,8 +394,8 @@
       "url": "https://movil.ejeserver.com/live/masmusica.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.14,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.12,
+      "checked_at": "2026-12-10 05:28:03",
       "error": ""
     }
   },
@@ -474,24 +410,8 @@
       "url": "https://movil.ejeserver.com/live/masmusica.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.11,
-      "checked_at": "2026-12-09 14:08:19",
-      "error": ""
-    }
-  },
-  {
-    "name": "Suram TV (720p)",
-    "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "co.m3u",
-    "validation": {
-      "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.17,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.12,
+      "checked_at": "2026-12-10 05:28:14",
       "error": ""
     }
   },
@@ -506,8 +426,8 @@
       "url": "https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.81,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.76,
+      "checked_at": "2026-12-10 05:28:03",
       "error": ""
     }
   },
@@ -522,8 +442,72 @@
       "url": "https://livetv.305streamhd.com:3111/live/suramtvlive.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.42,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.36,
+      "checked_at": "2026-12-10 05:28:04",
+      "error": ""
+    }
+  },
+  {
+    "name": "Suram TV (720p)",
+    "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u",
+    "validation": {
+      "url": "https://us.streaminghd.cl/suramtv/index.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.14,
+      "checked_at": "2026-12-10 05:28:04",
+      "error": ""
+    }
+  },
+  {
+    "name": "Catve FM (720p) [Not 24/7]",
+    "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u",
+    "validation": {
+      "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.94,
+      "checked_at": "2026-12-10 05:28:03",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radio TV Neuquén (720p) [Not 24/7]",
+    "url": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 1.41,
+      "checked_at": "2026-12-10 05:28:03",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radio Tropical Tarapoto (480p) [Not 24/7]",
+    "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u",
+    "validation": {
+      "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.21,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -539,23 +523,7 @@
       "online": true,
       "status_code": 200,
       "response_time": 0.24,
-      "checked_at": "2026-12-09 14:08:15",
-      "error": ""
-    }
-  },
-  {
-    "name": "Radio Tropical Tarapoto (480p) [Not 24/7]",
-    "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "pe.m3u",
-    "validation": {
-      "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.17,
-      "checked_at": "2026-12-09 14:08:16",
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -570,8 +538,8 @@
       "url": "https://live.obslivestream.com/tvoriente/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.13,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.21,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -586,8 +554,8 @@
       "url": "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.12,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.17,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -602,8 +570,8 @@
       "url": "https://eu1.servers10.com:8081/8004/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.49,
-      "checked_at": "2026-12-09 14:08:15",
+      "response_time": 0.7,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -618,8 +586,8 @@
       "url": "https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.3,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.38,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -634,8 +602,8 @@
       "url": "https://byecablecluster.ddns.net/neira/neira.stream/index.fmp4.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.54,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.65,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -650,8 +618,24 @@
       "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.24,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.22,
+      "checked_at": "2026-12-10 05:28:05",
+      "error": ""
+    }
+  },
+  {
+    "name": "Radio Uno Tacna (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u",
+    "validation": {
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.95,
+      "checked_at": "2026-12-10 05:28:04",
       "error": ""
     }
   },
@@ -667,23 +651,23 @@
       "online": true,
       "status_code": 200,
       "response_time": 0.45,
-      "checked_at": "2026-12-09 14:08:20",
+      "checked_at": "2026-12-10 05:28:15",
       "error": ""
     }
   },
   {
-    "name": "Radio Uno Tacna (720p)",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+    "name": "Heliconia Radio TV (720p)",
+    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
-    "source": "pe.m3u",
+    "source": "co.m3u",
     "validation": {
-      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+      "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 1.51,
-      "checked_at": "2026-12-09 14:08:16",
+      "response_time": 0.05,
+      "checked_at": "2026-12-10 05:28:17",
       "error": ""
     }
   },
@@ -699,87 +683,7 @@
       "online": true,
       "status_code": 200,
       "response_time": 1.51,
-      "checked_at": "2026-12-09 14:08:16",
-      "error": ""
-    }
-  },
-  {
-    "name": "Heliconia Radio TV (720p)",
-    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "co.m3u",
-    "validation": {
-      "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.03,
-      "checked_at": "2026-12-09 14:08:22",
-      "error": ""
-    }
-  },
-  {
-    "name": "Estacion Limache TV (720p)",
-    "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "cl.m3u",
-    "validation": {
-      "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.13,
-      "checked_at": "2026-12-09 14:08:18",
-      "error": ""
-    }
-  },
-  {
-    "name": "Atlantis Radio TV (720p)",
-    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "pe.m3u",
-    "validation": {
-      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 1.88,
-      "checked_at": "2026-12-09 14:08:16",
-      "error": ""
-    }
-  },
-  {
-    "name": "Correa Radiovision",
-    "url": "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "ar.m3u",
-    "validation": {
-      "url": "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.08,
-      "checked_at": "2026-12-09 14:08:18",
-      "error": ""
-    }
-  },
-  {
-    "name": "Chocolate FM (720p)",
-    "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8",
-    "logo": "",
-    "group": "General",
-    "country": "XX",
-    "source": "cl.m3u",
-    "validation": {
-      "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8",
-      "online": true,
-      "status_code": 200,
-      "response_time": 0.38,
-      "checked_at": "2026-12-09 14:08:17",
+      "checked_at": "2026-12-10 05:28:05",
       "error": ""
     }
   },
@@ -794,24 +698,72 @@
       "url": "https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.56,
-      "checked_at": "2026-12-09 14:08:17",
+      "response_time": 0.64,
+      "checked_at": "2026-12-10 05:28:06",
       "error": ""
     }
   },
   {
-    "name": "ACE Country Radio KPVM-LD (480p)",
-    "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
+    "name": "Chocolate FM (720p)",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
-    "source": "us.m3u",
+    "source": "cl.m3u",
     "validation": {
-      "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
+      "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.13,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.5,
+      "checked_at": "2026-12-10 05:28:06",
+      "error": ""
+    }
+  },
+  {
+    "name": "Atlantis Radio TV (720p)",
+    "url": "https://cdn.whiplash.cc/whiplash-atlas/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u",
+    "validation": {
+      "url": "https://cdn.whiplash.cc/whiplash-atlas/index.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.08,
+      "checked_at": "2026-12-10 05:28:18",
+      "error": ""
+    }
+  },
+  {
+    "name": "Estacion Limache TV (720p)",
+    "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "cl.m3u",
+    "validation": {
+      "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.27,
+      "checked_at": "2026-12-10 05:28:06",
+      "error": ""
+    }
+  },
+  {
+    "name": "Correa Radiovision",
+    "url": "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u",
+    "validation": {
+      "url": "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 0.3,
+      "checked_at": "2026-12-10 05:28:18",
       "error": ""
     }
   },
@@ -826,24 +778,24 @@
       "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.48,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.45,
+      "checked_at": "2026-12-10 05:28:07",
       "error": ""
     }
   },
   {
-    "name": "EnerGeek Radio (720p) [Geo-blocked]",
-    "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
+    "name": "ACE Country Radio KPVM-LD (480p)",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
     "logo": "",
     "group": "General",
     "country": "XX",
-    "source": "cl.m3u",
+    "source": "us.m3u",
     "validation": {
-      "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
+      "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.37,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.25,
+      "checked_at": "2026-12-10 05:28:07",
       "error": ""
     }
   },
@@ -858,24 +810,24 @@
       "url": "https://v1.tustreaming.cl/emociontv/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.45,
-      "checked_at": "2026-12-09 14:08:23",
+      "response_time": 0.53,
+      "checked_at": "2026-12-10 05:28:20",
       "error": ""
     }
   },
   {
-    "name": "Estacion TV (720p)",
-    "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+    "name": "EnerGeek Radio (720p) [Geo-blocked]",
+    "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
     "logo": "",
     "group": "General",
     "country": "XX",
     "source": "cl.m3u",
     "validation": {
-      "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26",
       "online": true,
       "status_code": 200,
-      "response_time": 0.89,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.48,
+      "checked_at": "2026-12-10 05:28:07",
       "error": ""
     }
   },
@@ -890,8 +842,24 @@
       "url": "https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 1.1,
-      "checked_at": "2026-12-09 14:08:18",
+      "response_time": 0.66,
+      "checked_at": "2026-12-10 05:28:07",
+      "error": ""
+    }
+  },
+  {
+    "name": "Estacion TV (720p)",
+    "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "cl.m3u",
+    "validation": {
+      "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+      "online": true,
+      "status_code": 200,
+      "response_time": 1.0,
+      "checked_at": "2026-12-10 05:28:07",
       "error": ""
     }
   },
@@ -906,8 +874,8 @@
       "url": "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8",
       "online": true,
       "status_code": 200,
-      "response_time": 0.37,
-      "checked_at": "2026-12-09 14:08:28",
+      "response_time": 0.44,
+      "checked_at": "2026-12-10 05:28:26",
       "error": ""
     }
   }
