@@ -125758,5 +125758,29 @@
     "group": "Movies",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "4Kids TV (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+    "logo": "https://i.imgur.com/507piHp.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "7 Info (1080p)",
+    "url": "https://stream.7info.net/live/7info/index.m3u8",
+    "logo": "https://i.imgur.com/jcl1nNR.png",
+    "group": "News",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "AXN White Portugal",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
   }
 ]
