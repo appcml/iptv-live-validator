@@ -125782,5 +125782,29 @@
     "group": "General",
     "country": "XX",
     "source": "us.m3u"
+  },
+  {
+    "name": "7TV Bahia",
+    "url": "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "7TV Costa Noroeste",
+    "url": "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "7TV Sierra",
+    "url": "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
