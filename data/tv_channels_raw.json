@@ -125806,5 +125806,149 @@
     "group": "General",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "Golden Edge (1080p)",
+    "url": "http://181.224.200.5:2277/play/a0bd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "Golden Plus (1080p)",
+    "url": "http://45.5.118.152:8000/play/a03p/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "GloboNews (1080p)",
+    "url": "http://79.127.238.228:14093",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "Globoplay Novelas (1080p)",
+    "url": "http://79.127.238.228:14455",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "Globoplay Novelas (1080p)",
+    "url": "http://79.127.238.228:14455/VIVA.ts",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "GNT (1080p)",
+    "url": "http://170.82.202.31/GNT/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.21.38:8000/play/a0cv/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.64.206:10000/play/a0w4/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0sb",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.79.87.131:8000/play/a0f0/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.205.130.194:4000/play/a0ck",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.205.130.194:4000/play/a0dz",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://181.225.190.242:8000/play/a00q",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://186.148.182.83:8000/play/a0al/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.60.46.228:8888/play/a04c/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.61.42.218:9000/play/a09n/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.109.2.92:8000/play/a00q/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Karibena (720p)",
+    "url": "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
   }
 ]
