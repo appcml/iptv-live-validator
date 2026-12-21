@@ -125958,5 +125958,21 @@
     "group": "General",
     "country": "XX",
     "source": "us.m3u"
+  },
+  {
+    "name": "2M MENA (576p)",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+    "logo": "https://i.imgur.com/PJYTfHi.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Golden Premier (1080p)",
+    "url": "http://200.57.28.141:8540/play/a0ln",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
   }
 ]
