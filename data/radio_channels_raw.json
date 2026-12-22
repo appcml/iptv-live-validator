@@ -894,5 +894,53 @@
     "group": "General",
     "country": "XX",
     "source": "us.m3u"
+  },
+  {
+    "name": "MBC FM (1080p)",
+    "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8",
+    "logo": "https://i.imgur.com/lF8UxvR.png",
+    "group": "Music",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Pulse95 Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+    "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
+    "group": "Undefined",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Sharjah Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+    "logo": "https://i.imgur.com/q7GGALe.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Sharjah Radio Quran (1080p)",
+    "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+    "logo": "https://i.imgur.com/MxZlOvc.png",
+    "group": "Religious",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Watar Radio (1080p)",
+    "url": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
+    "logo": "https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",
+    "group": "Undefined",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Sharq Radio TV (1080p)",
+    "url": "https://59nyqa5elwap-hls-live.5centscdn.com/Sharq/eec89088ee408b80387155272b113256.sdp/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sharq_TV_Logo_2020.jpg/960px-Sharq_TV_Logo_2020.jpg",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]

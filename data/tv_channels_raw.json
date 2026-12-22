@@ -125982,5 +125982,413 @@
     "group": "Kids",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "Guizhou TV (2160p)",
+    "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+    "logo": "https://i.imgur.com/nkcKCdr.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "beIN 4K (2160p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+    "logo": "https://i.imgur.com/TTxh9tZ.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Univision WGBO-DT (2160p)",
+    "url": "https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null",
+    "logo": "https://i.imgur.com/5RIEi99.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Monroe Community Media Education Channel (1920p)",
+    "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
+    "logo": "https://i.imgur.com/gS4x0uX.png",
+    "group": "Education",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Monroe Community Media Public Access Channel (1920p)",
+    "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
+    "logo": "https://i.imgur.com/gS4x0uX.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Antena 1 HD (1440p)",
+    "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR 1 (1440p)",
+    "url": "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/CcUX1gB.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR 2 (1440p)",
+    "url": "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/mKouHIZ.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR 3 (1440p)",
+    "url": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/yHCuTap.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Cluj (1440p)",
+    "url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/RkDra93.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Craiova (1440p)",
+    "url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/vxWbQiy.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Cultural (1440p)",
+    "url": "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/U9i70C9.png",
+    "group": "Culture",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Iasi (1440p)",
+    "url": "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/Kxkihds.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Info (1440p)",
+    "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/7oE7ThR.png",
+    "group": "News",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR International (1440p)",
+    "url": "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/w28wcHs.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Sport (1440p)",
+    "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+    "group": "General;Sports",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "TVR Timisoara (1440p)",
+    "url": "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/0x6Edei.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "AZA TV HD (1280p)",
+    "url": "https://novacasthd.com/hls/azatvhn/index.m3u8",
+    "logo": "https://i.imgur.com/Jytpy32.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Tigo Sports+ (1280p)",
+    "url": "https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "group": "Sports",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "City of Monroe Government Channel (1280p)",
+    "url": "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8",
+    "logo": "https://i.imgur.com/U5fZkCN.jpeg",
+    "group": "Legislative",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Teleguarico (1280p)",
+    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+    "logo": "https://i.imgur.com/omZQfq0.jpeg",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Trace Brazuca (1090p)",
+    "url": "https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8",
+    "logo": "https://i.imgur.com/DFBocPu.png",
+    "group": "Music",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "IRIB 2 (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "IRIB 3 (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+    "group": "Sports",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Tamasha (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png",
+    "group": "Movies",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "IRIB Omid (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Andorra TV (1080p)",
+    "url": "https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Al Mashhad (1080p)",
+    "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]",
+    "logo": "https://i.imgur.com/6G6fxs5.png",
+    "group": "News",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Dubai TV International (1080p)",
+    "url": "http://185.9.2.18/chid_139/index.m3u8",
+    "logo": "https://i.imgur.com/UMmbyHv.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Nickelodeon Arabia (1080i)",
+    "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "MBC 3 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+    "logo": "https://i.imgur.com/PVt8OPN.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "MBC+ Variety (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+    "logo": "https://i.imgur.com/SfA0YaR.png",
+    "group": "Entertainment",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "MBC+ Power (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
+    "logo": "https://i.imgur.com/SWa6PX4.png",
+    "group": "Undefined",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Nicktoons Arabia (1080i)",
+    "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Nick Jr. Arabia (1080p)",
+    "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+    "group": "Kids",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Fann (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
+    "logo": "https://i.imgur.com/bQWhS0W.png",
+    "group": "Entertainment",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Movies Action (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8",
+    "logo": "https://i.imgur.com/uOzyKup.png",
+    "group": "Movies",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Movies Hollywood (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8",
+    "logo": "https://i.imgur.com/ygywH3O.png",
+    "group": "Movies",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Mezze (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+    "logo": "https://i.imgur.com/BGypWYj.png",
+    "group": "Documentary",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Family (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+    "logo": "https://i.imgur.com/UHKrdBL.png",
+    "group": "Family",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Yahala (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+    "logo": "https://i.imgur.com/FHyYEDC.png",
+    "group": "Entertainment",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Yahala Bil Arabi (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+    "logo": "https://i.imgur.com/963jtZb.png",
+    "group": "Undefined",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Series Prime (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
+    "logo": "https://i.imgur.com/5UO3QHi.png",
+    "group": "Series",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "OSN Showcase Classics (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8",
+    "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "MBC 2 (1080p)",
+    "url": "http://185.9.2.18/chid_375/index.m3u8",
+    "logo": "https://i.imgur.com/n9mSHuP.png",
+    "group": "Movies",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "MBC Action (1080p)",
+    "url": "http://185.9.2.18/chid_378/index.m3u8",
+    "logo": "https://i.imgur.com/OWZAghw.png",
+    "group": "Entertainment",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Zee Alwan (1080p)",
+    "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "group": "Entertainment;Series",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "RTA (1080p)",
+    "url": "https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8",
+    "logo": "https://i.imgur.com/pJU2KPh.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "RTA Education (1080p)",
+    "url": "https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8",
+    "logo": "https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png",
+    "group": "Undefined",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Maawj TV (1080p)",
+    "url": "https://maawjhls.wns.live/hls/stream.m3u8",
+    "logo": "https://maawj.tv/wp-content/uploads/2025/03/favicon.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
+  },
+  {
+    "name": "Fieri Tv (1080p)",
+    "url": "https://live.fieritv.com/hls/fieritv/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
