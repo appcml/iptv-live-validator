@@ -126414,5 +126414,21 @@
     "group": "General",
     "country": "XX",
     "source": "co.m3u"
+  },
+  {
+    "name": "Golden Premier (1080p)",
+    "url": "http://200.229.147.210:9999/play/a00k/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "Karibena",
+    "url": "http://201.77.61.226:8000/play/a0qd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
   }
 ]
