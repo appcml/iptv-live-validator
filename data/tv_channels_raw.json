@@ -126390,5 +126390,29 @@
     "group": "General",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "BabyFirst Spanish (480p)",
+    "url": "http://181.78.106.127:5000/play/a0sa/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.110.96.238:8000/play/a0mu/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://190.121.140.222:8081/CARACOL/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
   }
 ]
