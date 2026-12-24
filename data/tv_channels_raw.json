@@ -126430,5 +126430,53 @@
     "group": "General",
     "country": "XX",
     "source": "pe.m3u"
+  },
+  {
+    "name": "Golden Premier 2 (1080p)",
+    "url": "http://200.57.28.141:8540/play/a0lo",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "History (720p)",
+    "url": "http://45.177.114.114/HISTORY/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "History (720p)",
+    "url": "http://170.83.16.50/HISTORY/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://200.59.191.177:8000/play/a001/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://200.115.96.61:9090/play/a0jk/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Caracol TV (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca070/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
   }
 ]
