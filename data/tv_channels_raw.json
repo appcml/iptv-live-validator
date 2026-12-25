@@ -126478,5 +126478,581 @@
     "group": "General",
     "country": "XX",
     "source": "co.m3u"
+  },
+  {
+    "name": "24 Horas (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "cl.m3u"
+  },
+  {
+    "name": "Canal 13 (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1yh/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "cl.m3u"
+  },
+  {
+    "name": "ChileVision (1080p)",
+    "url": "http://186.33.57.100:8000/play/a13e/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "cl.m3u"
+  },
+  {
+    "name": "A&E (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "A&E Latin America (1080p)",
+    "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "ABC (720p)",
+    "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "ACC Network (1080p)",
+    "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "ACC Network (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "ACL Cornhole TV (1080p)",
+    "url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "Alkalema TV (1080p)",
+    "url": "https://ca1.buximedia.com/coa/alkalema/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "American Heroes Channel (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "Animal Planet Latin America HD (1080p)",
+    "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "Animal Planet Latin America HD (720p)",
+    "url": "https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "AVI (1080p)",
+    "url": "http://190.60.41.52:25000/play/a05j/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "AXN Black Romania (576i)",
+    "url": "http://92.83.151.161:8808/play/a053/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "AXN Latin America (1080p)",
+    "url": "http://200.115.96.61:9090/play/a045/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "3CatInfo (1080p)",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "3CatInfo (1080p) [Geo-blocked]",
+    "url": "https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "3CatInfo [Geo-blocked]",
+    "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "3CatInfo [Geo-blocked]",
+    "url": "https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "3CatInfo [Geo-blocked]",
+    "url": "https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "AMC Break (540p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "AMC Living (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Antena 3 Internacional (1080p)",
+    "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Antena 3 Internacional (1080p)",
+    "url": "http://200.115.120.1:8000/play/ca018/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Antena 3 Internacional (576i)",
+    "url": "http://181.78.16.156:18000/play/a0db",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Antena 3 Internacional (480p)",
+    "url": "http://200.115.96.61:9090/play/a0ie/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Atrescine (1080i)",
+    "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Atreseries Internacional (1080i)",
+    "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Atreseries Internacional (1080i)",
+    "url": "http://168.228.44.241:9997/play/a071/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Atreseries Internacional (1080i)",
+    "url": "http://200.115.96.61:9090/play/a0jw/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Atreseries Internacional (576i)",
+    "url": "http://200.115.120.1:8000/play/ca0101/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "AXN (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "AXN CEE Romania HD (1080i)",
+    "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Be Mad (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Betis TV (1080p)",
+    "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Boing (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Bom Cine (576p)",
+    "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Calle 13 Universal (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Canal 4 Catalunya (1080p)",
+    "url": "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Canal 4 Mallorca (1080p)",
+    "url": "https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "es.m3u"
+  },
+  {
+    "name": "Azteca Deportes Network (576p)",
+    "url": "http://186.33.57.100:8000/play/a1x4/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "bitMe Latin America (720p)",
+    "url": "https://streaming.onnethn.com/BITME/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "CineLatino (720p)",
+    "url": "https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "Distrito Comedia (720p)",
+    "url": "https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX (1080p)",
+    "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX Central (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2om/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX Central ElSalvador (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2po/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX Central Guatemala (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2on/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX Central Nicaragua (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FOX Central Pamana (1080p)",
+    "url": "http://186.33.57.100:8000/play/a2oo/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "FX (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "mx.m3u"
+  },
+  {
+    "name": "America Sports (1080p)",
+    "url": "http://200.50.155.180:8010/play/a0h0d/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u"
+  },
+  {
+    "name": "C5N (1080p)",
+    "url": "http://200.50.155.180:8010/play/a0h22/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u"
+  },
+  {
+    "name": "Canal 22 (1080p)",
+    "url": "https://media.cdnvid.com/public/7c3g8h159tip.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u"
+  },
+  {
+    "name": "Cine.Ar (1080p)",
+    "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "ar.m3u"
+  },
+  {
+    "name": "CNN Brasil (720p)",
+    "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "Conexao TV (720p)",
+    "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "EUTV (1080p)",
+    "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "br.m3u"
+  },
+  {
+    "name": "ATV Colombia",
+    "url": "https://movil.ejeserver.com/live/atvcol.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Cablenoticias (1080p)",
+    "url": "http://186.33.57.100:8000/play/a27o/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Canal 55 Telemorisco TV (1080p)",
+    "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Canal RCN (576p)",
+    "url": "http://186.33.57.100:8000/play/a2ns/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "Canal RCN (480p)",
+    "url": "https://tinyurl.com/COLcanalrcn",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "co.m3u"
+  },
+  {
+    "name": "America Television (1080p)",
+    "url": "http://38.250.174.39:8199/play/a017/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "America Television (1080p)",
+    "url": "http://200.50.155.180:8010/play/PERU01/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "ATV (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03x/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "Canal N (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03o/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "Casma TV (1080p)",
+    "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "CNC Cajamarca (1080p)",
+    "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "Exitosa TV (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03p/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
+  },
+  {
+    "name": "Global TV (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03z/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "pe.m3u"
   }
 ]
