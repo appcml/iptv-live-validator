@@ -127054,5 +127054,13 @@
     "group": "General",
     "country": "XX",
     "source": "pe.m3u"
+  },
+  {
+    "name": "11 TV [Geo-blocked]",
+    "url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u9",
+    "logo": "https://i.imgur.com/0Ey0nMc.png",
+    "group": "General",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
