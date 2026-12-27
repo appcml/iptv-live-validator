@@ -1,10 +1,10 @@
 {
-  "scraped_at": "2026-12-27 10:54:39",
+  "scraped_at": "2026-12-27 17:14:52",
   "sources_checked": 10,
-  "new_tv_found": 883,
-  "new_radio_found": 17,
-  "added_tv": 0,
+  "new_tv_found": 496,
+  "new_radio_found": 4,
+  "added_tv": 2,
   "added_radio": 0,
-  "total_tv": 15883,
+  "total_tv": 15885,
   "total_radio": 119
 }
