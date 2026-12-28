@@ -127078,5 +127078,21 @@
     "group": "General",
     "country": "XX",
     "source": "mx.m3u"
+  },
+  {
+    "name": "AXN Latin America Andes (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
+  },
+  {
+    "name": "AXN Latin America Andes (1080p)",
+    "url": "http://190.121.140.222:8081/AXN/index.m3u8",
+    "logo": "",
+    "group": "General",
+    "country": "XX",
+    "source": "us.m3u"
   }
 ]
