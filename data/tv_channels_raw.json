@@ -127126,5 +127126,13 @@
     "group": "Entertainment",
     "country": "XX",
     "source": "index.m3u"
+  },
+  {
+    "name": "5Drama (1080p)",
+    "url": "http://94.130.33.171:8089/33/index.m3u8",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",
+    "group": "Series",
+    "country": "XX",
+    "source": "index.m3u"
   }
 ]
