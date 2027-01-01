@@ -1,20 +1,20 @@
 # Canales Activos M3U
 
-**Actualizado:** 2027-01-01 01:10:22
+**Actualizado:** 2027-01-01 09:13:18
 **Estado:** Todos los streams verificados y online
 
 ## Estadisticas
-- **TV:** 321 canales funcionando
+- **TV:** 323 canales funcionando
 - **Radio:** 53 estaciones funcionando
-- **Total:** 374 streams activos
+- **Total:** 376 streams activos
 
 ## Descargas
 
 | Lista | Canales | Link |
 |-------|---------|------|
-| TV | 321 | [lista_tv.m3u](output/lista_tv.m3u) |
+| TV | 323 | [lista_tv.m3u](output/lista_tv.m3u) |
 | Radio | 53 | [lista_radio.m3u](output/lista_radio.m3u) |
-| Completa | 374 | [lista_completa.m3u](output/lista_completa.m3u) |
+| Completa | 376 | [lista_completa.m3u](output/lista_completa.m3u) |
 
 ## API JSON (para tu app)
 
